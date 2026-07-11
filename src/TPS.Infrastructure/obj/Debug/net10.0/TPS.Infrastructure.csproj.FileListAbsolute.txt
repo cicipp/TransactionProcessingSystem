@@ -1,0 +1,15 @@
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Infrastructure/bin/Debug/net10.0/TPS.Infrastructure.deps.json
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Infrastructure/bin/Debug/net10.0/TPS.Infrastructure.dll
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Infrastructure/bin/Debug/net10.0/TPS.Infrastructure.pdb
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Infrastructure/bin/Debug/net10.0/TPS.Domain.dll
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Infrastructure/bin/Debug/net10.0/TPS.Domain.pdb
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Infrastructure/obj/Debug/net10.0/TPS.Infrastructure.csproj.AssemblyReference.cache
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Infrastructure/obj/Debug/net10.0/TPS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Infrastructure/obj/Debug/net10.0/TPS.Infrastructure.AssemblyInfoInputs.cache
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Infrastructure/obj/Debug/net10.0/TPS.Infrastructure.AssemblyInfo.cs
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Infrastructure/obj/Debug/net10.0/TPS.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Infrastructure/obj/Debug/net10.0/TPS.Infr.73379C1F.Up2Date
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Infrastructure/obj/Debug/net10.0/TPS.Infrastructure.dll
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Infrastructure/obj/Debug/net10.0/refint/TPS.Infrastructure.dll
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Infrastructure/obj/Debug/net10.0/TPS.Infrastructure.pdb
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Infrastructure/obj/Debug/net10.0/ref/TPS.Infrastructure.dll

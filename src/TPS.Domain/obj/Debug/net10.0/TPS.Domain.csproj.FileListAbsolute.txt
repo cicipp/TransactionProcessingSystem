@@ -1,0 +1,11 @@
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Domain/bin/Debug/net10.0/TPS.Domain.deps.json
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Domain/bin/Debug/net10.0/TPS.Domain.dll
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Domain/bin/Debug/net10.0/TPS.Domain.pdb
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Domain/obj/Debug/net10.0/TPS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Domain/obj/Debug/net10.0/TPS.Domain.AssemblyInfoInputs.cache
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Domain/obj/Debug/net10.0/TPS.Domain.AssemblyInfo.cs
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Domain/obj/Debug/net10.0/TPS.Domain.csproj.CoreCompileInputs.cache
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Domain/obj/Debug/net10.0/TPS.Domain.dll
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Domain/obj/Debug/net10.0/refint/TPS.Domain.dll
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Domain/obj/Debug/net10.0/TPS.Domain.pdb
+/Users/nursahmelis/TransactionProcessingSystem/src/TPS.Domain/obj/Debug/net10.0/ref/TPS.Domain.dll
