@@ -38,7 +38,7 @@ namespace TPS.API.Controllers
             return CreatedAtAction(nameof(GetById), new { id = user.Id }, _mapper.Map<UserDto>(user));
         }
 
-        [HttpPost("{id}")]
+        [HttpPut("{id}")]
         public async Task<IActionResult> Update(string id, CreateUserDto dto)
         {
             var user = await _repository.GetByIdAsync(id);

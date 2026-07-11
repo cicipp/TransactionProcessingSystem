@@ -30,14 +30,21 @@ namespace TPS.API.Controllers
         public async Task<IActionResult> Add(CreateTransactionDto dto)
         {
             var transaction = _mapper.Map<Transaction>(dto);
+
             await _repository.AddAsync(transaction);
             await _repository.SaveChangesAsync();
+
+
             return Ok(_mapper.Map<TransactionDto>(transaction));
         }
 
         [HttpGet]
-        public async Task<IActionResult> Get() => Ok(_mapper.Map<IEnumerable<TransactionDto>>(await _repository.GetAllAsync()));
+        public async Task<IActionResult> Get()
+        {
+            
+         return Ok(_mapper.Map<IEnumerable<TransactionDto>>(await _repository.GetAllAsync()));
 
+        }
         [HttpGet("analytics/per-user")]
         public async Task<IActionResult> GetTotalPerUser()
         {

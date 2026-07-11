@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TPS.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d110b2785d723fe18e34684109a6966c954e613b")]
 [assembly: System.Reflection.AssemblyProductAttribute("TPS.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TPS.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
